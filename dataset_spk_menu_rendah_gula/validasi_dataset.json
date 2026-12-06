@@ -1,0 +1,9 @@
+{
+  "responden": 200,
+  "bahan": 50,
+  "menu": 50,
+  "rules": 27,
+  "unique_ids": 200,
+  "foreign_keys_valid": true,
+  "menu_totals_calculated_from_ingredients": true
+}

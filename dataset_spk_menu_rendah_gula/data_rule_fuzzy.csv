@@ -1,0 +1,28 @@
+id_rule,kategori_asupan_gula,kategori_kecukupan_energi,kategori_kualitas_menu,output_kelayakan_menu,nilai_output
+R01,Rendah,Kurang,Rendah,Tidak Layak,32
+R02,Rendah,Kurang,Sedang,Dipertimbangkan,47
+R03,Rendah,Kurang,Tinggi,Dipertimbangkan,56
+R04,Rendah,Sesuai,Rendah,Dipertimbangkan,50
+R05,Rendah,Sesuai,Sedang,Dipertimbangkan,65
+R06,Rendah,Sesuai,Tinggi,Direkomendasikan,74
+R07,Rendah,Berlebih,Rendah,Tidak Layak,28
+R08,Rendah,Berlebih,Sedang,Dipertimbangkan,43
+R09,Rendah,Berlebih,Tinggi,Dipertimbangkan,52
+R10,Sedang,Kurang,Rendah,Tidak Layak,30
+R11,Sedang,Kurang,Sedang,Dipertimbangkan,45
+R12,Sedang,Kurang,Tinggi,Dipertimbangkan,54
+R13,Sedang,Sesuai,Rendah,Dipertimbangkan,48
+R14,Sedang,Sesuai,Sedang,Dipertimbangkan,63
+R15,Sedang,Sesuai,Tinggi,Direkomendasikan,72
+R16,Sedang,Berlebih,Rendah,Tidak Layak,26
+R17,Sedang,Berlebih,Sedang,Dipertimbangkan,41
+R18,Sedang,Berlebih,Tinggi,Dipertimbangkan,50
+R19,Tinggi,Kurang,Rendah,Tidak Layak,12
+R20,Tinggi,Kurang,Sedang,Tidak Layak,27
+R21,Tinggi,Kurang,Tinggi,Tidak Layak,36
+R22,Tinggi,Sesuai,Rendah,Tidak Layak,30
+R23,Tinggi,Sesuai,Sedang,Dipertimbangkan,45
+R24,Tinggi,Sesuai,Tinggi,Dipertimbangkan,54
+R25,Tinggi,Berlebih,Rendah,Tidak Layak,8
+R26,Tinggi,Berlebih,Sedang,Tidak Layak,23
+R27,Tinggi,Berlebih,Tinggi,Tidak Layak,32

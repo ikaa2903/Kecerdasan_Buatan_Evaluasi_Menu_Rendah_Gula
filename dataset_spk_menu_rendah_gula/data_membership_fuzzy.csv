@@ -1,0 +1,13 @@
+variabel,himpunan_fuzzy,jenis_fungsi,parameter,satuan,dasar_penentuan
+Asupan gula harian,Rendah,trapesium,"[0, 0, 20, 30]",g/hari,"Rancangan penelitian; ambang operasional konservatif di bawah 50 g/hari, bukan batas klinis individual."
+Asupan gula harian,Sedang,segitiga,"[20, 40, 60]",g/hari,Rancangan penelitian untuk transisi di sekitar acuan umum 50 g/hari; bukan standar diagnosis.
+Asupan gula harian,Tinggi,trapesium,"[50, 60, 100, 100]",g/hari,Rancangan penelitian; mulai meningkat sekitar acuan umum 50 g/hari.
+Kecukupan energi,Kurang,trapesium,"[0, 0, 80, 95]",% AKG,Rancangan penelitian; persentase asupan dibanding AKG kelompok umur/jenis kelamin.
+Kecukupan energi,Sesuai,segitiga,"[85, 100, 115]",% AKG,"Rancangan penelitian; rentang mendekati AKG, bukan penetapan klinis."
+Kecukupan energi,Berlebih,trapesium,"[105, 120, 160, 160]",% AKG,Rancangan penelitian; zona di atas kisaran kecukupan.
+Kualitas menu,Rendah,trapesium,"[0, 0, 40, 55]",skor 0-100,"Skor heuristik internal dari gula, serat, protein; wajib divalidasi ahli gizi/peneliti."
+Kualitas menu,Sedang,segitiga,"[40, 60, 80]",skor 0-100,Rancangan penelitian untuk membagi mutu relatif menu.
+Kualitas menu,Tinggi,trapesium,"[70, 85, 100, 100]",skor 0-100,Rancangan penelitian untuk menu dengan mutu relatif tinggi.
+Kelayakan menu,Tidak Layak,trapesium,"[0, 0, 25, 45]",skor 0-100,"Output crisp centroid; label keputusan internal sistem, bukan klaim klinis."
+Kelayakan menu,Dipertimbangkan,segitiga,"[30, 50, 70]",skor 0-100,Output fuzzy rancangan penelitian.
+Kelayakan menu,Direkomendasikan,trapesium,"[60, 80, 100, 100]",skor 0-100,Output fuzzy rancangan penelitian; perlu pemeriksaan kesesuaian porsi individu.

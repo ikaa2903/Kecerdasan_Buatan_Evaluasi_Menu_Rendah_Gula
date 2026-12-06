@@ -1,0 +1,6 @@
+streamlit>=1.40
+pandas>=2.0
+numpy>=1.26
+matplotlib>=3.8
+# opsional, hanya untuk test_fuzzy.py (validasi silang):
+# scikit-fuzzy>=0.5.0
